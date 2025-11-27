@@ -1,0 +1,16 @@
+test_name: "Test for dummy-email-server : a dummy email server"
+stages:
+  - name: POST request to /email
+    request:
+      url: http://dummy-email-server:8000/email
+      method: POST
+      headers:
+        content-type: application/json
+      json:
+        sender_email: "test@example.com"
+        email_count: 5
+        ip_address: "192.168.1.100"
+    response:
+      strict: false
+      status_code: 
+        - 200

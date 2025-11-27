@@ -1,0 +1,15 @@
+# Services Configuration for a dummy email server
+# Generated service configuration
+
+
+name: dummy-email-server
+directory: .
+cpuCores: 1
+memoryMB: 512
+instances: 1
+port: 8000
+runtime: python
+env:
+    HOST: "0.0.0.0"
+    PORT: 8000
+    

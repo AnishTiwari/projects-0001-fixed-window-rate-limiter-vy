@@ -1,0 +1,5 @@
+name: dummy-email-serverredis
+cpuCores: 1
+memoryMB: 256
+followers: 0
+password: ""

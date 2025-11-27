@@ -1,0 +1,6 @@
+name: dummy-email-serverpostgresql
+cpuCores: 1
+memoryMB: 512
+dbName: postgres
+user: postgres
+password: postgres

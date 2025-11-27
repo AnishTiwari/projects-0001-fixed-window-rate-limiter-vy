@@ -1,0 +1,4 @@
+
+runtimeInMinutes: 15
+env:
+    HOST: dummy-email-server:8000
